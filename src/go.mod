@@ -3,7 +3,7 @@ module github.com/opslevel/cli
 go 1.26.10
 
 require (
-	github.com/creasty/defaults v1.11.0
+	github.com/creasty/defaults v1.11.1
 	github.com/go-git/go-git/v5 v5.19.5
 	github.com/go-resty/resty/v2 v2.17.2
 	github.com/gosimple/slug v1.15.0
